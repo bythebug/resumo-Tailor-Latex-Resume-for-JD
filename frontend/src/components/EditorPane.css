@@ -1,0 +1,82 @@
+.editor-pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  overflow: hidden;
+}
+
+.editor-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.editor-section:last-child {
+  border-bottom: none;
+}
+
+.editor-header {
+  padding: 12px 16px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.editor-header h2 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.latex-editor,
+.job-description-editor {
+  flex: 1;
+  padding: 16px;
+  border: none;
+  resize: none;
+  font-family: 'Courier New', 'Monaco', monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  outline: none;
+  overflow-y: auto;
+}
+
+.latex-editor {
+  background: #fafafa;
+  color: #333;
+}
+
+.job-description-editor {
+  background: #fff;
+  color: #333;
+}
+
+.latex-editor::placeholder,
+.job-description-editor::placeholder {
+  color: #999;
+}
+
+/* Scrollbar styling */
+.latex-editor::-webkit-scrollbar,
+.job-description-editor::-webkit-scrollbar {
+  width: 8px;
+}
+
+.latex-editor::-webkit-scrollbar-track,
+.job-description-editor::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.latex-editor::-webkit-scrollbar-thumb,
+.job-description-editor::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.latex-editor::-webkit-scrollbar-thumb:hover,
+.job-description-editor::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
