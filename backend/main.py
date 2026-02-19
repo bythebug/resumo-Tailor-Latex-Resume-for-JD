@@ -1,5 +1,5 @@
 """
-Resumo - AI-Powered Resume Customization Tool
+Resumo - Tailor LaTeX resumes for JD.
 Backend API using FastAPI
 """
 from fastapi import FastAPI, HTTPException
@@ -16,7 +16,7 @@ from .services.project_service import ProjectService
 
 load_dotenv()
 
-app = FastAPI(title="Resumo API", version="1.0.0")
+app = FastAPI(title="Resumo - Tailor LaTeX resumes for JD.", version="1.0.0")
 
 # CORS middleware
 app.add_middleware(
@@ -64,7 +64,7 @@ class ProjectSaveRequest(BaseModel):
 
 @app.get("/")
 async def root():
-    return {"message": "Resumo API is running"}
+    return {"message": "Resumo - Tailor LaTeX resumes for JD."}
 
 
 @app.post("/api/resume/update")

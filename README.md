@@ -1,8 +1,8 @@
-# Resumo - AI-Powered Resume Customization Tool
+# Resumo - Tailor LaTeX resumes for JD.
 
 **Open source** · [bythebug](https://github.com/bythebug)
 
-Resumo is a web application that helps you customize your LaTeX resume to match job descriptions using AI. Simply paste your LaTeX resume code and a job description, and Resumo will intelligently update your resume to include relevant keywords and highlight matching experiences.
+Resumo helps you tailor your LaTeX resume to job descriptions: paste your resume and a JD, get suggestions, apply edits, and chat with the assistant—all without regenerating the whole document. Simply paste your LaTeX resume code and a job description, and Resumo will intelligently update your resume to include relevant keywords and highlight matching experiences.
 
 ## Features
 
